@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MathNet.Numerics" Version="5.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StochasticSim.Core\StochasticSim.Core.csproj" />
+    <ProjectReference Include="..\StochasticSim.Algorithms\StochasticSim.Algorithms.csproj" />
+    <ProjectReference Include="..\StochasticSim.Kinetics\StochasticSim.Kinetics.csproj" />
+    <ProjectReference Include="..\StochasticSim.Mcmc\StochasticSim.Mcmc.csproj" />
+    <ProjectReference Include="..\StochasticSim.Optimization\StochasticSim.Optimization.csproj" />
+    <ProjectReference Include="..\StochasticSim.Processes\StochasticSim.Processes.csproj" />
+    <ProjectReference Include="..\StochasticSim.Performance\StochasticSim.Performance.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StochasticSim.Algorithms/StochasticSim.Algorithms.csproj" />
+    <Project Path="src/StochasticSim.Api/StochasticSim.Api.csproj" />
+    <Project Path="src/StochasticSim.Core/StochasticSim.Core.csproj" />
+    <Project Path="src/StochasticSim.Kinetics/StochasticSim.Kinetics.csproj" />
+    <Project Path="src/StochasticSim.Mcmc/StochasticSim.Mcmc.csproj" />
+    <Project Path="src/StochasticSim.Optimization/StochasticSim.Optimization.csproj" />
+    <Project Path="src/StochasticSim.Performance/StochasticSim.Performance.csproj" />
+    <Project Path="src/StochasticSim.Processes/StochasticSim.Processes.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StochasticSim.Algorithms.Tests/StochasticSim.Algorithms.Tests.csproj" />
+    <Project Path="tests/StochasticSim.Kinetics.Tests/StochasticSim.Kinetics.Tests.csproj" />
+    <Project Path="tests/StochasticSim.Mcmc.Tests/StochasticSim.Mcmc.Tests.csproj" />
+    <Project Path="tests/StochasticSim.Optimization.Tests/StochasticSim.Optimization.Tests.csproj" />
+    <Project Path="tests/StochasticSim.Performance.Tests/StochasticSim.Performance.Tests.csproj" />
+    <Project Path="tests/StochasticSim.Processes.Tests/StochasticSim.Processes.Tests.csproj" />
+  </Folder>
+</Solution>

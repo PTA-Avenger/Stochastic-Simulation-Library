@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Pgv9fYZC9ck=",
+  "success": true,
+  "projectFilePath": "C:\\Stochastic-Simulation-Library\\src\\StochasticSim.Processes\\StochasticSim.Processes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Thato\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

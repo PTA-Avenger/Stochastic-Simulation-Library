@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VFUEAXYQrEI=",
+  "success": true,
+  "projectFilePath": "C:\\Stochastic-Simulation-Library\\src\\StochasticSim.Optimization\\StochasticSim.Optimization.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Thato\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
